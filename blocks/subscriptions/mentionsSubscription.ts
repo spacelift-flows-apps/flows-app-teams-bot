@@ -5,6 +5,7 @@ export const mentionsSubscription: AppBlock = {
   description:
     "Subscribes to @mentions of the bot in Teams. Emits events with mention text, channel info, and conversation details for replying.",
   category: "Subscription",
+  entrypoint: true,
 
   config: {
     channelId: {

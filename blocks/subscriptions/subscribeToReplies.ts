@@ -5,6 +5,7 @@ export const subscribeToReplies: AppBlock = {
   description:
     "Subscribes to replies in a conversation thread. Emits events for each reply (excluding bot messages).",
   category: "Subscription",
+  entrypoint: true,
 
   config: {},
 
